@@ -1,13 +1,11 @@
 body {
   font-family: Arial, sans-serif;
-<<<<<<< HEAD
-  background-color: #fce4ec;
-=======
   background-color: #eaf2f8;
->>>>>>> feature/winter-sale
   color: #333;
 }
 h1 {
   color: #2c3e50;
 }
-a { text-decoration: none; }
+a {
+  text-decoration: none;
+}
